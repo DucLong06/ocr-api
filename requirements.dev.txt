@@ -74,7 +74,7 @@ pandas==1.1.5
 parso==0.7.1
 pathspec==0.7.0
 pickleshare==0.7.5
-Pillow==8.4.0
+Pillow==13.0.0
 pluggy==1.0.0
 prefetch-generator==1.0.1
 prompt-toolkit==3.0.31
