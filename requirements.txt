@@ -4,7 +4,7 @@
 # Base ----------------------------------------
 matplotlib==3.3.4
 numpy==1.19.5
-opencv-python==4.5.4.58
+opencv-python==4.8.1.78
 Pillow==8.4.0
 PyYAML==6.0
 requests==2.26.0
