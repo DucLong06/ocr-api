@@ -7,7 +7,7 @@ numpy==1.19.5
 opencv-python==4.5.4.58
 Pillow==8.4.0
 PyYAML==6.0
-requests==2.26.0
+requests==2.33.0
 scipy==1.5.4  # Google Colab version
 torch==1.8.0
 torchvision==0.9.0
