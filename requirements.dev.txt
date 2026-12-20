@@ -78,7 +78,7 @@ Pillow==8.4.0
 pluggy==1.0.0
 prefetch-generator==1.0.1
 prompt-toolkit==3.0.31
-protobuf==3.19.1
+protobuf==5.29.6
 psutil==5.9.3
 py==1.11.0
 pyasn1==0.4.8
