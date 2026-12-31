@@ -6,7 +6,7 @@ astor==0.8.1
 atomicwrites==1.4.1
 attrs==22.1.0
 backcall==0.2.0
-black==19.10b0
+black==26.10.1
 cached-property==1.5.2
 cachetools==4.2.4
 certifi==2021.5.30
